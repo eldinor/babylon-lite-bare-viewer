@@ -1,0 +1,36 @@
+{
+  "name": "@litools/babylon-lite-bare-viewer",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./features/clearColor": {
+      "types": "./dist/features/clearColor.d.ts",
+      "import": "./dist/features/clearColor.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "vite --host 127.0.0.1",
+    "docs": "typedoc",
+    "dev": "vite --host 127.0.0.1",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@babylonjs/lite": "^1.6.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "typedoc": "^0.28.19",
+    "typescript": "^5.9.2",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.4"
+  }
+}

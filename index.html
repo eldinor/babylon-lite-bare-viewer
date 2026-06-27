@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Babylon Lite Functional Viewer Demo</title>
+    <script type="module" src="/demo/main.ts"></script>
+  </head>
+  <body>
+    <main class="viewer-shell">
+      <aside class="panel" aria-label="Viewer controls">
+        <div>
+          <p class="eyebrow">Functional API Demo</p>
+          <h1 id="model-title">BoomBox</h1>
+        </div>
+
+        <div class="control-group">
+          <select id="model" aria-label="Model">
+            <option value="https://playground.babylonjs.com/scenes/BoomBox.glb">
+              BoomBox
+            </option>
+            <option value="https://assets.babylonjs.com/meshes/aerobatic_plane.glb">
+              Aerobatic plane
+            </option>
+            <option value="https://assets.babylonjs.com/meshes/Marble/marbleTower/marbleTower.gltf">
+              Marble tower
+            </option>
+          </select>
+          <input
+            id="file"
+            type="file"
+            accept=".glb,.gltf,model/gltf-binary,model/gltf+json"
+            hidden
+          />
+          <button id="upload" type="button">Upload GLB</button>
+        </div>
+
+        <div class="controls">
+          <button id="checkers-button" type="button">Checkers</button>
+          <button id="dark-button" type="button">Dark BG</button>
+          <button id="light-button" type="button">Light BG</button>
+        </div>
+
+        <div class="controls">
+          <button id="transparent-scene-button" type="button">Transparent Scene</button>
+          <button id="dark-scene-button" type="button">Dark Scene</button>
+          <button id="light-scene-button" type="button">Light Scene</button>
+        </div>
+
+        <div class="status" id="status" role="status">Loading BoomBox</div>
+
+        <p class="source">
+          Model source:
+          <a id="model-source" href="https://playground.babylonjs.com/scenes/BoomBox.glb">
+            playground.babylonjs.com/scenes/BoomBox.glb
+          </a>
+        </p>
+      </aside>
+
+      <section class="stage" aria-label="Model viewer">
+        <canvas id="viewer-canvas"></canvas>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "entryPoints": ["src/index.ts", "src/features/clearColor.ts"],
+  "out": "docs",
+  "includeVersion": true,
+  "excludeInternal": true,
+  "hideGenerator": true,
+  "readme": "none"
+}
